@@ -9,5 +9,4 @@ This is the lowest layer of the system which is in charge of all the processes s
 ## DinaWall_Core Packages
 
 * **Core**: It contains the fundamental classes for the administration of all the components of DinaWall_App, such as DinaWallUtil which offers all the necessary methods for the installation processes, adjustment of environment variables, administration of Json files, verification of system integrity among other functionalities. which will be studied in more depth later.
-
-It also has the DinaWallCore class which could be called the main API that is used as an endpoint by the UI, this api offers methods such as setting the desktop environment, adjusting a wallpaper on the desktop, interface for the installation of a dinawallpaper.
+It also has the DinaWallCore class which could be called the main API that is used as an endpoint by the UI, this api offers methods such as setting the desktop environment, adjusting a wallpaper on the desktop, interface for the installation of a dinawallpaper, get the list of wallpapers installed by the user, get the current dinawallpaper adjusted by the user, delete an installed dinawallpaper, it is also in charge of starting or stopping the daemon that is in charge of the dynamic change.
